@@ -10,12 +10,12 @@ import {
 
 /* FIREBASE */
 const firebaseConfig = {
-  apiKey: "AIzaSyBJX1M5RBfbQuylsLKNsaKflTD0l19l6lI",
-  authDomain: "chroma-esport-eva.firebaseapp.com",
-  projectId: "chroma-esport-eva",
-  storageBucket: "chroma-esport-eva.firebasestorage.app",
-  messagingSenderId: "789903307423",
-  appId: "1:789903307423:web:710c9041ad65603d03a8aa"
+  apiKey: "AIzaSyDg_UpBjJ9Q3NzJxDdpYL3abfAKlUJbKEY",
+  authDomain: "chroma-rocket-league.firebaseapp.com",
+  projectId: "chroma-rocket-league",
+  storageBucket: "chroma-rocket-league.firebasestorage.app",
+  messagingSenderId: "730152316064",
+  appId: "1:730152316064:web:484f5ff63f946424ec6dc5"
 };
 
 const app = initializeApp(firebaseConfig);
